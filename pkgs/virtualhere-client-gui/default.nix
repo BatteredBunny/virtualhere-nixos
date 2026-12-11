@@ -85,8 +85,9 @@ let
       libgcc.lib
       libjpeg
       libxkbcommon.out
-      libz.out
+      zlib.out
       pango.out
+      libpulseaudio.out
 
       libsm.out
       libx11.out
